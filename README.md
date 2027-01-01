@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img width="100%" src="./assets/hero-dark.svg" alt="Terminal running curl api.fouzan.dev/v1/whoami. Response: Malik Fouzan Khan (MFK), Hyderabad. Software Engineer at Zenoids Technologies and part-time Trainer at Code For India Foundation. Builds backend systems that survive production. Open to freelance.">
+  <img width="100%" src="./assets/hero-dark.svg" alt="Terminal running curl api.fouzan.dev/v1/whoami. Response: Malik Fouzan Khan (MFK), Hyderabad. Software Engineer at Tecfoz Solutions LLP and part-time Trainer at Code For India Foundation. Builds backend systems that survive production. Open to freelance.">
 </picture>
 
 <a href="https://www.fouzan.dev" target="_blank"><img src="https://img.shields.io/badge/Portfolio-fouzan.dev-39d353?style=plastic&labelColor=0d1117" alt="Portfolio: fouzan.dev"></a>&nbsp;&nbsp;&nbsp;
@@ -69,7 +69,7 @@ Rate limit:  unlimited curiosity
   "data": [
     {
       "role": "Software Engineer",
-      "company": "Zenoids Technologies",
+      "company": "Tecfoz Solutions LLP",
       "type": "full-time",
       "focus": "backends for client products"
     },
@@ -115,7 +115,7 @@ Rate limit:  unlimited curiosity
 
 ```json
 {
-  "building": "Zenoids CRM @ Zenoids Technologies",
+  "building": "Clinic Management System",
   "learning": ["Docker in depth", "security best practices"],
   "open_to":  "freelance projects",
   "contact":  "https://www.fouzan.dev"
