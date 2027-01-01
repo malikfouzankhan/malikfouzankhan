@@ -7,7 +7,7 @@ HTTP/2 200 OK  content-type: application/json  38ms
   "alias": "MFK",
   "location": "Hyderabad, IN",
   "roles": [
-    { "title": "Software Engineer", "at": "Zenoids Technologies" },
+    { "title": "Software Engineer", "at": "Tecfoz Solutions LLP" },
     { "title": "Trainer (part-time)", "at": "Code For India Foundation" }
   ],
   "core": "backend systems that survive production",
@@ -50,7 +50,7 @@ HTTP/2 200 OK  content-type: application/json  38ms
   <text class="reveal" style="animation-delay:2.42s" x="45.4" y="160" xml:space="preserve"><tspan class="key">"alias"</tspan><tspan class="punct">:</tspan><tspan class="text"> </tspan><tspan class="str">"MFK"</tspan><tspan class="punct">,</tspan></text>
   <text class="reveal" style="animation-delay:2.51s" x="45.4" y="183" xml:space="preserve"><tspan class="key">"location"</tspan><tspan class="punct">:</tspan><tspan class="text"> </tspan><tspan class="str">"Hyderabad, IN"</tspan><tspan class="punct">,</tspan></text>
   <text class="reveal" style="animation-delay:2.60s" x="45.4" y="206" xml:space="preserve"><tspan class="key">"roles"</tspan><tspan class="punct">:</tspan><tspan class="text"> </tspan><tspan class="punct">[</tspan></text>
-  <text class="reveal" style="animation-delay:2.69s" x="62.8" y="229" xml:space="preserve"><tspan class="punct">{</tspan><tspan class="text"> </tspan><tspan class="key">"title"</tspan><tspan class="punct">:</tspan><tspan class="text"> </tspan><tspan class="str">"Software Engineer"</tspan><tspan class="punct">,</tspan><tspan class="text"> </tspan><tspan class="key">"at"</tspan><tspan class="punct">:</tspan><tspan class="text"> </tspan><tspan class="str">"Zenoids Technologies"</tspan><tspan class="text"> </tspan><tspan class="punct">}</tspan><tspan class="punct">,</tspan></text>
+  <text class="reveal" style="animation-delay:2.69s" x="62.8" y="229" xml:space="preserve"><tspan class="punct">{</tspan><tspan class="text"> </tspan><tspan class="key">"title"</tspan><tspan class="punct">:</tspan><tspan class="text"> </tspan><tspan class="str">"Software Engineer"</tspan><tspan class="punct">,</tspan><tspan class="text"> </tspan><tspan class="key">"at"</tspan><tspan class="punct">:</tspan><tspan class="text"> </tspan><tspan class="str">"Tecfoz Solutions LLP"</tspan><tspan class="text"> </tspan><tspan class="punct">}</tspan><tspan class="punct">,</tspan></text>
   <text class="reveal" style="animation-delay:2.78s" x="62.8" y="252" xml:space="preserve"><tspan class="punct">{</tspan><tspan class="text"> </tspan><tspan class="key">"title"</tspan><tspan class="punct">:</tspan><tspan class="text"> </tspan><tspan class="str">"Trainer (part-time)"</tspan><tspan class="punct">,</tspan><tspan class="text"> </tspan><tspan class="key">"at"</tspan><tspan class="punct">:</tspan><tspan class="text"> </tspan><tspan class="str">"Code For India Foundation"</tspan><tspan class="text"> </tspan><tspan class="punct">}</tspan></text>
   <text class="reveal" style="animation-delay:2.87s" x="45.4" y="275" xml:space="preserve"><tspan class="punct">]</tspan><tspan class="punct">,</tspan></text>
   <text class="reveal" style="animation-delay:2.96s" x="45.4" y="298" xml:space="preserve"><tspan class="key">"core"</tspan><tspan class="punct">:</tspan><tspan class="text"> </tspan><tspan class="str">"backend systems that survive production"</tspan><tspan class="punct">,</tspan></text>
